@@ -11,4 +11,6 @@ See the gif below if your still not sure how to install it:
 
 If installed correctly you should see cat's in your 3D View on your side bar (This appears when pressing the N Key on your keyboard). See image below.
 
-![image](https://github.com/Yusarina/Rina-s-Blender-Tools/assets/104736380/886d5751-91e7-4e15-aa09-c3d1027ec238)
+![Screenshot 2024-01-29 155826](https://github.com/Yusarina/Rina-s-Blender-Tools/assets/104736380/f3f80466-c9f4-4e42-921c-be1c462fcaeb)
+
+
