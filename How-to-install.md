@@ -3,7 +3,7 @@ NOTE TO WINDOWS STORE USERS, STOP USING THE WINDOWS STORE VERSION YOU WILL HAVE 
 - [Download the plugin here](https://github.com/Yusarina/Rina-s-Blender-Tools/releases)
   - Important: Do NOT extract the downloaded zip! You will need the zip file during installation!
 - Install the addon in blender like so:
-  = In Blender 3.6+ go to Edit > Preferences > Add-ons. Also you don't need to save the user settings there.
+  - In Blender 3.6+ go to Edit > Preferences > Add-ons. Also you don't need to save the user settings there.
 
 See the gif below if your still not sure how to install it:
 
