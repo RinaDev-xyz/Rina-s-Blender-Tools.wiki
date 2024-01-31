@@ -1,6 +1,7 @@
 NOTE TO WINDOWS STORE USERS, STOP USING THE WINDOWS STORE VERSION YOU WILL HAVE ISSUES, PLEASE EITHER USE THE STEAM VERSION OR THE ONE FROM THE OFFICIAL BLENDER WEBSITE.
 
-- [Download the plugin here](https://github.com/Yusarina/Rina-s-Blender-Tools/releases)
+- [Download the plugin here](https://github.com/Yusarina/Rina-s-Blender-Tools/tree/blender-40-main)
+  - Please note the main branch version is very basic, most new features and bug fixes are currently on the dev branch [here](https://github.com/Yusarina/Rina-s-Blender-Tools/tree/blender-40-dev)
   - Important: Do NOT extract the downloaded zip! You will need the zip file during installation!
 - Install the addon in blender like so:
   - In Blender 3.6+ go to Edit > Preferences > Add-ons. Also you don't need to save the user settings there.
