@@ -1,6 +1,6 @@
 ## Features.
 
-Currently the tools only have two features, however more are too come soon!
+Currently the tools has several features, however more are too come soon!
 
 - Combines Meshes - either all or by selected.
   - Will attempt to fix UV Cords when joining.
