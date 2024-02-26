@@ -28,7 +28,7 @@ This will join all your meshes together, this will also attempt to fix UV cords 
 This will join meshes you select together, this will also attempt to fix UV cords when joining and will apply all transforms when joining. 
 
 ### Remove doubles:
-This will remove doubles from all meshes, this is better then doing it manually, however it will not remove doubles if the mesh has shapekeys.
+This will remove doubles from selected meshes, this is better then doing it manually, however it will not remove doubles if the mesh has shapekeys.
 
 ### Combine Materials:
 This will combine all similar materials in all meshes in the armature, You don't need to select the armature, it will just grab the one in the scene.
