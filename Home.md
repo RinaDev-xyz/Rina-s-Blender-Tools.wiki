@@ -7,6 +7,6 @@ Rina's Blender Tools is an set of tools to help shorten steps needed to optimize
 3. [Blender Version Support Policies](https://github.com/Yusarina/Rina-s-Blender-Tools/wiki/Blender-Version-Support-Policies)
 4. [Features](https://github.com/Yusarina/Rina-s-Blender-Tools/wiki/Features)
 5. [Manual](https://github.com/Yusarina/Rina-s-Blender-Tools/wiki/Manual)
-6. (Common issues and known bugs)(https://github.com/Yusarina/Rina-s-Blender-Tools/wiki/Common-issues-and-known-bugs)
+6. [Common issues and known bugs](https://github.com/Yusarina/Rina-s-Blender-Tools/wiki/Common-issues-and-known-bugs)
  
 
