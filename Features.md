@@ -10,6 +10,10 @@ Currently the tools has several features, however more are too come soon!
 - Bone merging - Select a parent bone and merge all child bones at a ratio amount.
 - Remove zero weight bones - Will remove all zero weight bones from the armature.
 - Remove constraints - remove all bone constraints.
+- Merge Bones Weights
+  - To Parents - This will merge weights of selected bones to it's parent.
+  - To Active - This will merge weights of selected bone to the active one (Last bone selected).
+- Connect Bones - This will connect all bones to their children.
 - Separate by material - Will separate meshes by materials.
 - Separate by loose parts - Will separate meshes by loose parts.
 - UI Language System - Currently you can change the plugin UI language to English, Japanese and Korean.
