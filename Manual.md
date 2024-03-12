@@ -45,8 +45,14 @@ Merge bones will allow you to choose an parent bone and merge any child bones wi
 ### Remove Zero Weight Bones:
 This removes any bone with Zero weight, that's it.
 
-### Remove Constraints
+### Remove Constraints:
 This removes any bone constraints, that's it.
+
+### Merge Bones Weights:
+Merge bones weights will allow you to merge selected bones weights to either their parent (To Parent) or the the active bone, which is the last selected bone (To Active). 
+
+### Connect Bones:
+Connect bones will connect all bones to their children.
 
 ## Other Options:
 These are things that don't fall in any other category.
